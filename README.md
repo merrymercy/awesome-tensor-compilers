@@ -4,6 +4,7 @@
 
 A list of awesome compiler projects and papers for tensor computation and deep learning. 
 
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested AI agent system prompts for tensor compiler workflow orchestration, automated ML model optimization management, and multi-agent coordination. MIT licensed.
 ## Contents
 - [Open Source Projects](#open-source-projects)
 - [Papers](#papers)
