@@ -45,6 +45,7 @@ A list of awesome compiler projects and papers for tensor computation and deep l
 - [NN-512: A Compiler That Generates C99 Code for Neural Net Inference](https://nn-512.com/)
 - [DaCeML: A Data-Centric Compiler for Machine Learning](https://github.com/spcl/daceml)
 - [Mirage: A Multi-level Superoptimizer for Tensor Algebra](https://github.com/mirage-project/mirage)
+- [Anneal: A tinygrad-style deep learning compiler written in Go](https://github.com/georgebuilds/anneal)
 
 ## Papers
 
