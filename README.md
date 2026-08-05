@@ -45,6 +45,7 @@ A list of awesome compiler projects and papers for tensor computation and deep l
 - [NN-512: A Compiler That Generates C99 Code for Neural Net Inference](https://nn-512.com/)
 - [DaCeML: A Data-Centric Compiler for Machine Learning](https://github.com/spcl/daceml)
 - [Mirage: A Multi-level Superoptimizer for Tensor Algebra](https://github.com/mirage-project/mirage)
+- [LIFT: Unified AI + Quantum Compiler Framework](https://github.com/rustnew/Lift) — Rust compiler framework with a single SSA IR for tensor ops (110+ ops: attention, MoE, quantisation), quantum gates, and classical-quantum hybrids. 13 optimisation passes, O0-O3 pipelines, cost modelling, LLVM IR / ONNX / OpenQASM 3.0 backends. [crates.io](https://crates.io/crates/lift-core) | [docs](https://docs.rs/lift-core)
 
 ## Papers
 
